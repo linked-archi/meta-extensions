@@ -1,0 +1,153 @@
+{
+  "id": "meta-extensions",
+  "requires": [
+    "meta-core"
+  ],
+  "assets": [
+    {
+      "file": "ai-governance/ai-governance-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/ai-governance/metamodel#"
+    },
+    {
+      "file": "ai-governance/ai-governance-onto.ttl",
+      "namespace": "https://meta.linked.archi/ai-governance/onto#"
+    },
+    {
+      "file": "ai-governance/ai-governance-reference-data.ttl",
+      "namespace": "https://meta.linked.archi/ai-governance/reference-data#"
+    },
+    {
+      "file": "ai-governance/ai-governance-shapes.ttl",
+      "namespace": "https://meta.linked.archi/ai-governance/shapes#"
+    },
+    {
+      "file": "ai-governance/ai-governance-tax.ttl",
+      "namespace": "https://meta.linked.archi/ai-governance/tax#"
+    },
+    {
+      "file": "arch-decision/arch-decision-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/arch-decision/metamodel#"
+    },
+    {
+      "file": "arch-decision/arch-decision-onto.ttl",
+      "namespace": "https://meta.linked.archi/arch-decision#"
+    },
+    {
+      "file": "arch-decision/arch-decision-shapes.ttl",
+      "namespace": "https://meta.linked.archi/arch-decision-shapes#"
+    },
+    {
+      "file": "arch-decision/arch-decision-tax.ttl",
+      "namespace": "https://meta.linked.archi/arch-decision/tax#"
+    },
+    {
+      "file": "cloud-services/cloud-services-onto.ttl",
+      "namespace": "https://meta.linked.archi/cloud-services/onto#"
+    },
+    {
+      "file": "cloud-services/cloud-services-tax.ttl",
+      "namespace": "https://meta.linked.archi/cloud-services/tax#"
+    },
+    {
+      "file": "ea-service/ea-service-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/ea-service/metamodel#"
+    },
+    {
+      "file": "ea-service/ea-service-onto.ttl",
+      "namespace": "https://meta.linked.archi/ea-service/onto#"
+    },
+    {
+      "file": "ea-service/ea-service-reference-data.ttl",
+      "namespace": "https://meta.linked.archi/ea-service/reference-data#"
+    },
+    {
+      "file": "ea-service/ea-service-shapes.ttl",
+      "namespace": "https://meta.linked.archi/ea-service/shapes#"
+    },
+    {
+      "file": "ea-service/ea-service-tax.ttl",
+      "namespace": "https://meta.linked.archi/ea-service/tax#"
+    },
+    {
+      "file": "financial-architecture/financial-architecture-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/financial-architecture/metamodel#"
+    },
+    {
+      "file": "financial-architecture/financial-architecture-onto.ttl",
+      "namespace": "https://meta.linked.archi/financial-architecture/onto#"
+    },
+    {
+      "file": "financial-architecture/financial-architecture-reference-data.ttl",
+      "namespace": "https://meta.linked.archi/financial-architecture/reference-data#"
+    },
+    {
+      "file": "financial-architecture/financial-architecture-shapes.ttl",
+      "namespace": "https://meta.linked.archi/financial-architecture/shapes#"
+    },
+    {
+      "file": "financial-architecture/financial-architecture-tax.ttl",
+      "namespace": "https://meta.linked.archi/financial-architecture/tax#"
+    },
+    {
+      "file": "ml-systems/ml-quality-attributes.ttl",
+      "namespace": "https://meta.linked.archi/ml-systems/quality-attributes#"
+    },
+    {
+      "file": "ml-systems/ml-systems-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/ml-systems/metamodel#"
+    },
+    {
+      "file": "ml-systems/ml-systems-onto.ttl",
+      "namespace": "https://meta.linked.archi/ml-systems/onto#"
+    },
+    {
+      "file": "ml-systems/ml-systems-shapes.ttl",
+      "namespace": "https://meta.linked.archi/ml-systems/shapes#"
+    },
+    {
+      "file": "ml-systems/ml-systems-tax.ttl",
+      "namespace": "https://meta.linked.archi/ml-systems/tax#"
+    },
+    {
+      "file": "processes/arch-processes-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/arch-processes/metamodel#"
+    },
+    {
+      "file": "processes/arch-processes-tax.ttl",
+      "namespace": "https://meta.linked.archi/arch-processes/tax#"
+    },
+    {
+      "file": "processes/archProcesses-shapes.ttl",
+      "namespace": "https://meta.linked.archi/arch-processes-shapes#"
+    },
+    {
+      "file": "processes/archProcesses.ttl",
+      "namespace": "https://meta.linked.archi/arch-processes#"
+    },
+    {
+      "file": "quality-attributes/quality-attributes.ttl",
+      "namespace": "https://meta.linked.archi/quality-attributes#"
+    },
+    {
+      "file": "ref-arch/ref-arch-metamodel.ttl",
+      "namespace": "https://meta.linked.archi/ref-arch/metamodel#"
+    },
+    {
+      "file": "ref-arch/ref-arch-tax.ttl",
+      "namespace": "https://meta.linked.archi/ref-arch/tax#"
+    },
+    {
+      "file": "ref-arch/refArch.ttl",
+      "namespace": "https://meta.linked.archi/ref-arch#"
+    },
+    {
+      "file": "tactics/tactics-tax.ttl",
+      "namespace": "https://meta.linked.archi/tactics/tax#"
+    },
+    {
+      "file": "tactics/tactics.ttl",
+      "namespace": "https://meta.linked.archi/tactics#"
+    }
+  ],
+  "staticAssets": []
+}
