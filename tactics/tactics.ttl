@@ -33,14 +33,13 @@ responses, and to relate them to patterns and decisions.'''@en ;
     dcterms:abstract              "Architectural tactics organized by quality attribute."@en ;
     dcterms:created               "2020-07-27"^^xsd:date ;
     dcterms:issued                "2020-07-27"^^xsd:date ;
-    dcterms:modified              "2026-04-16"^^xsd:date ;
+    dcterms:modified              "2026-12-15"^^xsd:date ;
     dcterms:publisher                  "Linked.Archi"@en,
                                   <https://linked.archi> ;
     bibo:status                   "draft" ;
     owl:versionIRI                <https://meta.linked.archi/tactics/0.1.0#> ;
     owl:versionInfo               "0.1.0"@en ;
     schema:citation               "Linked.Archi Tactics Extension Ontology" ;
-    dcterms:source  "Bass L., Clements P., Kazman R. Software Architecture in Practice, 3rd ed. Addison-Wesley, 2012." ;
     prov:wasDerivedFrom "Bass L., Clements P., Kazman R. Software Architecture in Practice, 3rd ed. Addison-Wesley, 2012." ;
     rdfs:seeAlso                  <http://dx.doi.org/10.1016/j.jss.2010.04.067> ;
 .
