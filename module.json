@@ -30,11 +30,23 @@
     },
     {
       "file": "arch-decision/arch-decision-onto.ttl",
-      "namespace": "https://meta.linked.archi/arch-decision#"
+      "namespace": "https://meta.linked.archi/arch-decision#",
+      "previousVersions": [
+        {
+          "version": "0.0.9",
+          "file": "arch-decision/versions/0.0.9/arch-decision-onto.ttl"
+        }
+      ]
     },
     {
       "file": "arch-decision/arch-decision-shapes.ttl",
-      "namespace": "https://meta.linked.archi/arch-decision-shapes#"
+      "namespace": "https://meta.linked.archi/arch-decision-shapes#",
+      "previousVersions": [
+        {
+          "version": "0.1.0",
+          "file": "arch-decision/versions/0.1.0/arch-decision-shapes.ttl"
+        }
+      ]
     },
     {
       "file": "arch-decision/arch-decision-tax.ttl",
@@ -122,7 +134,13 @@
     },
     {
       "file": "processes/archProcesses.ttl",
-      "namespace": "https://meta.linked.archi/arch-processes#"
+      "namespace": "https://meta.linked.archi/arch-processes#",
+      "previousVersions": [
+        {
+          "version": "0.3.0",
+          "file": "processes/versions/0.3.0/archProcesses.ttl"
+        }
+      ]
     },
     {
       "file": "quality-attributes/quality-attributes.ttl",
